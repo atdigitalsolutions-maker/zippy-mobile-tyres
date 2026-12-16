@@ -1,0 +1,8 @@
+export const recentJobsList = [
+  { area: "Hove", locationDetail: "BN3 Church Road", tyresFitted: "2x Michelin CrossClimate 2 (205/55 R16)", vehicle: "Volkswagen Golf", responseTime: "42 mins", notes: "Fitted pair of all-season tyres on residential driveway with digital wheel balancing." },
+  { area: "A27 Brighton Bypass", locationDetail: "BN1 Patcham", tyresFitted: "1x Goodyear Eagle F1 Asymmetric 6 (245/40 R18)", vehicle: "Audi A4 Avant", responseTime: "36 mins", notes: "Rapid roadside replacement after pothole sidewall bulge near Patcham junction." },
+  { area: "Worthing", locationDetail: "BN14 Broadwater", tyresFitted: "1x Locking Wheel Nut Removal + Puncture Repair", vehicle: "Ford Focus ST-Line", responseTime: "30 mins", notes: "Extracted seized factory locking bolt without alloy damage and repaired rear tread puncture." },
+  { area: "Shoreham-by-Sea", locationDetail: "BN43 Harbour Way", tyresFitted: "2x Continental VanContact Eco (215/65 R16C)", vehicle: "Ford Transit Custom", responseTime: "48 mins", notes: "Heavy-duty 8-ply commercial van tyres fitted at local trade unit before morning deliveries." },
+  { area: "Lewes", locationDetail: "BN7 High Street", tyresFitted: "2x Pirelli Scorpion Verde (235/55 R19)", vehicle: "Volvo XC60", responseTime: "45 mins", notes: "XL-rated SUV tyres supplied, fitted, and torque-checked at customer workplace." },
+  { area: "Eastbourne", locationDetail: "BN21 Seafront", tyresFitted: "1x Bridgestone Turanza T005 RFT (225/45 R17)", vehicle: "BMW 320d M Sport", responseTime: "50 mins", notes: "Run-flat replacement carried out along A259 with full TPMS pressure reset." }
+];
