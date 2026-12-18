@@ -91,7 +91,7 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
     return {
       title: "Our Brighton Depot | Zippy Mobile Tyres",
       description:
-        "Visit Zippy Mobile Tyres at our Brighton depot on 24/7 Mobile Service  -  Brighton & Sussex. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
+        "Visit Zippy Mobile Tyres at our Brighton depot on 24/7 Mobile Service - Brighton & Sussex. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
       keywords:
         "tyre fitting Brighton depot, tyre shop Brighton, Zippy Mobile Tyres location, Brighton tyre centre",
       canonical: `${SITE_URL}/locations`,
